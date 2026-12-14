@@ -1,0 +1,24 @@
+# Bağımlılıklar ve derleme çıktısı (npm install / npm run build ile yeniden oluşur)
+node_modules/
+yayin/
+
+# Cloudflare Wrangler yerel önbelleği
+.wrangler/
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# Kaynak belgeler ve iç bilgiler — depoya girmez
+referanslar/
+
+# Gizli bilgiler (ileride eklenirse)
+.env
+.env.*
+.dev.vars
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
