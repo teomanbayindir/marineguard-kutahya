@@ -1,0 +1,19 @@
+// Cloudflare yayın ayarları — kullanım: npm run deploy
+// Sadece yayin/ klasörü yüklenir; referanslar/ ve diğer proje dosyaları asla yayına çıkmaz.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "marineguardkutahya",
+  "compatibility_date": "2026-12-01",
+  // Geçici ...workers.dev adresi kapalı: site yalnızca kendi alan adında yayında
+  "workers_dev": false,
+  // Siteye bağlı alan adları (DNS kaydı ve HTTPS sertifikası Cloudflare tarafından otomatik oluşturulur)
+  "routes": [
+    { "pattern": "marineguardkutahya.com.tr", "custom_domain": true },
+    { "pattern": "www.marineguardkutahya.com.tr", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./yayin",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
