@@ -1,0 +1,17 @@
+{
+  "name": "marineguard-kutahya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MarineGuard Kütahya sigorta acentesi web sitesi",
+  "scripts": {
+    "css": "tailwindcss -i ./src/site.css -o ./assets/site.css --minify",
+    "css:watch": "tailwindcss -i ./src/site.css -o ./assets/site.css --watch",
+    "build": "npm run css && node build.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "cf:login": "wrangler login"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17",
+    "wrangler": "^4.173.1"
+  }
+}
